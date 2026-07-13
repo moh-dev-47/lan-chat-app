@@ -1,0 +1,15 @@
+# Dépendances (régénérées via npm install, ne doivent JAMAIS être commitées)
+node_modules/
+
+# Fichiers de build (générés automatiquement, pas du code source)
+client/dist/
+
+# Variables d'environnement (contiennent parfois des secrets : mots de passe, URI Mongo...)
+.env
+
+# Fichiers système
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
